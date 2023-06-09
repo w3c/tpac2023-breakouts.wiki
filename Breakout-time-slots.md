@@ -1,5 +1,11 @@
 This is a DRAFT.
 
+# Breakout rooms
+
+* We anticipate 7 rooms per breakout slots
+
+# Time slots
+
 |Start|Duration|Activity|
 |-----|--------|--------|
 |9:30|60|**Session 1**|

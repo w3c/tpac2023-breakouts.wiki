@@ -1,5 +1,5 @@
 # Call for TPAC Breakouts
-**Date**: One month before TPAC<br/>
+**Date**: 30 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
 **To**: chairs@w3.org
 

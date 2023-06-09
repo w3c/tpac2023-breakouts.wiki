@@ -61,7 +61,6 @@ to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20
 With kind regards,
 Ian Jacobs
 
-
 [1] https://www.w3.org/2023/09/TPAC/
 
 ## Reminder of Call for TPAC Breakouts
@@ -71,7 +70,7 @@ Ian Jacobs
 
 Dear Chairs,
 
-TPAC 2023 is only about 6 weeks away! If you plan to propose a
+TPAC 2023 [1] is only about 6 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please take a moment
 to add yours to the list to generate excitement for the week's agenda.
 
@@ -91,6 +90,8 @@ to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20
 
 With kind regards,
 Ian Jacobs
+
+[1] https://www.w3.org/2023/09/TPAC/
 
 ## Draft breakout schedule available
 **Date**: 7 September 2023<br/>

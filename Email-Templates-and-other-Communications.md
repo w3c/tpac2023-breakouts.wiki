@@ -25,7 +25,7 @@ This year we are planning for 8 breakout rooms per time slot, and 7 time slots b
 To view proposed sessions:<br/>
    https://tinyurl.com/yt5kd7dt
 
-Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
+Before proposing a session, please see good practices for session chairs and how to propose a session (in GitHub):<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>
@@ -41,6 +41,34 @@ Ian Jacobs
 
 
 [1] https://www.w3.org/2023/09/TPAC/
+
+# Reminder of Call for TPAC Breakouts
+**Date**: 28 July 2023<br/>
+**Subject**: Reminder of Call for TPAC 2023 Breakout Sessions<br/>
+**To**: chairs@w3.org
+
+Dear Chairs,
+
+TPAC 2023 is only about 6 weeks away! If you plan to propose a
+breakout session (for Wednesday, 13 September), please take a moment
+to add yours to the list to generate excitement for the week's agenda.
+
+To view proposed sessions:<br/>
+   https://tinyurl.com/yt5kd7dt
+
+Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
+   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+
+To propose a session:<br/>
+   https://tinyurl.com/46668z38
+
+Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.
+
+If you have any question regarding the broader TPAC event, please write 
+to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+
+With kind regards,
+Ian Jacobs
 
 # Draft breakout schedule available
 **Date**: 7 September 2023

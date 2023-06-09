@@ -71,7 +71,7 @@ With kind regards,
 Ian Jacobs
 
 # Draft breakout schedule available
-**Date**: 7 September 2023
+**Date**: 7 September 2023<br/>
 **Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
 **To**: TPAC registrants registered to attend in person
 
@@ -87,7 +87,7 @@ With your W3C account, you can subscribe to sessions of interest in the W3C cale
  URL
 
 # Stable breakout schedule available
-**Date**: 11 September 2023
+**Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
 **To**: Session chairs
 
@@ -123,7 +123,7 @@ I'll follow up with you after TPAC regarding minutes and next steps.
 Thanks again for leading a session!
 
 # Post-TPAC thank you and request for minutes 
-**Date##: 20 September 2023
+**Date##: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
 **To**: Session chairs
 

@@ -1,6 +1,6 @@
 # Breakout rooms
 
-* We anticipate 7 rooms per breakout slots
+* We anticipate 8 rooms per breakout slots
 
 # Time slots
 

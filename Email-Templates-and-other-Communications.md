@@ -16,7 +16,7 @@ We introduce several new features of the unconference day this year:
 
 Once again this year:
 
-* All breakout sessions will have both a physical and a virtual component: they'll each be assigned a room in the event venue, and will be assigned a Zoom teleconference plugged into that room.
+* All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support.
 * Breakouts that are public (the "default") will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
 This year we are planning for 8 breakout rooms per time slot, and 7 time slots between 9:30am and 18:30 local time (along with breaks and lunch). For details, see:

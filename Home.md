@@ -1,7 +1,7 @@
 For TPAC 2023 Participants:
 
 * [Proposed sessions](https://github.com/w3c/tpac2023-breakouts/issues)
-* [Propose a session]()
+* [Propose a session](https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml)
 * Available Time slots
 
 For meeting planners:

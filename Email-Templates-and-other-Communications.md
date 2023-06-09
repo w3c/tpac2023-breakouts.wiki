@@ -28,7 +28,7 @@ To view proposed sessions:<br/>
 Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
-To propose a session:
+To propose a session:<br/>
    https://tinyurl.com/46668z38
 
 Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.

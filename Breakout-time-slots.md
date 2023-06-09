@@ -1,6 +1,7 @@
 This is a DRAFT.
 
 |Start|Duration|Activity|
+|-----|--------|--------|
 |9:30|60|'''Session 1''' |
 |10:30|30|Break|
 |11:00|60|'''Session 2'''|

@@ -18,7 +18,7 @@
 * After TPAC:
   * [Post-TPAC thank you and request for minutes](#Post-TPAC-thank-you-and-request-for-minutes)
 
-# Email templates
+# Email drafts
 
 ## Call for TPAC Breakouts
 **Date**: 30 June 2023<br/>

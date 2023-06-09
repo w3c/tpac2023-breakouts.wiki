@@ -5,7 +5,7 @@
 
 Dear Chairs,
 
-We look forward to seeing you soon in Seville for TPAC 2023 [1]!
+We look forward to seeing you soon in Seville for TPAC 2023 [1].
 
 Again this year, Wednesday (13 September) will be a type of "unconference" where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
 

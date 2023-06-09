@@ -42,15 +42,15 @@ Ian Jacobs
 
 [1] https://www.w3.org/2023/09/TPAC/
 
-
 # Draft breakout schedule available
-**Subject**: Initial schedule for W3C TPAC breakout sessions<br/>
+**Date**: 7 September 2023
+**Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
 **To**: TPAC registrants registered to attend in person
 
 Dear TPAC participants,
 
 I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
- &lt;URL&gt;
+ &lt;https://www.w3.org/2023/09/TPAC/breakouts.html&gt;
 
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
@@ -59,13 +59,14 @@ With your W3C account, you can subscribe to sessions of interest in the W3C cale
  &lt;URL&gt;
 
 # Stable breakout schedule available
+**Date**: 11 September 2023
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
 **To**: Session chairs
 
 Dear TPAC Breakout Chairs,
 
 First, thank you for proposing a session at this year's TPAC! I'm pleased to announce a stable schedule for sessions on Wednesday:<br/>
-&lt;URL&gt;
+&lt;https://www.w3.org/2023/09/TPAC/breakouts.html&gt;
 
 We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
@@ -73,11 +74,7 @@ We've endeavored to accommodate timing requests and to avoid conflicts; for more
 Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the W3C calendar:<br/>
 &lt;URL&gt;
 
-The sessions are also available on the TPAC web site:<br/>
-&lt;URL&gt;
-
-Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know.
-Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
+Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
 
 PREPARATION
 
@@ -109,6 +106,6 @@ To that end:
 
 * Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to me and I will update your session.
 
-* If interest parties would like to follow up after your discussion, where should we direct them? You can update your session description with information in the field labeled "For follow-up:"
+* To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
 
 Thank you!

@@ -1,7 +1,7 @@
-Information for TPAC 2023 Participants:
+For TPAC 2023 Participants:
 
 * Available Time slots
 
-Information for meeting planners
+For meeting planners:
 
-* 
+* [Meeting Planner Resources](Meeting-Planner-Resources)

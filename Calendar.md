@@ -4,7 +4,7 @@ This is a draft.
   * Registration opens
 * 30 June:
   * [Call for TPAC Breakouts](#Call-for-TPAC-Breakouts)
-* 30 July:
+* 28 July:
   * Reminder of call for breakouts, with mention of some initial proposals
 * 3 September
   * Deadline for submitting initial list of proposals.

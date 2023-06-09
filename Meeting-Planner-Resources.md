@@ -42,7 +42,7 @@ Once again this year:
 * Breakouts that are public (the "default") will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
 This year we are planning for 8 breakout rooms per time slot, and 7 time slots between 9:30am and 18:30 local time (along with breaks and lunch). For more information about time slots, see:
-   https://www.w3.org/wiki/TPAC/2023/SessionIdeas
+   https://tinyurl.com/msj5jt95
 
 To view proposed sessions:<br/>
    https://tinyurl.com/yt5kd7dt

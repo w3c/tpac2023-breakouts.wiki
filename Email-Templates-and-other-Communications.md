@@ -129,7 +129,7 @@ Thanks again for leading a session!
 
 Dear TPAC Breakout Chairs,
 
-Thank you for recently running a TPAC breakout session! We would like to make it easy for the
+Thank you for recently running a TPAC breakout session [1]! We would like to make it easy for the
 people who participated in your breakout and the broader W3C community to find out how it went.
 To that end:
 
@@ -138,3 +138,5 @@ To that end:
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
 
 Thank you!
+
+[1] https://github.com/w3c/tpac2023-breakouts/issues

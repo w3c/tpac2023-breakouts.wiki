@@ -12,7 +12,7 @@ Again this year, Wednesday (13 September) will be a type of "unconference" where
 We introduce several new features of the unconference day this year:
 
 * The schedule includes both 60-minute and 30-minute sessions.
-* Participants will use GitHub to propose, develop, and update session information. We will automatically integrate the final session information into both the TPAC Web site and TPAC calendar. 
+* Participants will use GitHub to propose, develop, and update session information. We will automatically  integrate this session information into both the TPAC Web site and TPAC calendar. 
 
 Once again this year:
 

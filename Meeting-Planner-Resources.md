@@ -6,6 +6,8 @@
   * [Call for TPAC Breakouts](#Call-for-TPAC-Breakouts)
 * 28 July:
   * [Reminder of Call for TPAC Breakouts](#Reminder-of-Call-for-TPAC-Breakouts), with mention of some initial proposals
+* 28 August:
+  * [Second Reminder of Call for TPAC Breakouts](#Reminder-of-Call-for-TPAC-Breakouts), with mention of some initial proposals
 * 3 September
   * Deadline for submitting initial list of proposals.
 * 4 September
@@ -64,7 +66,7 @@ Ian Jacobs
 
 ## Reminder of Call for TPAC Breakouts
 **Date**: 28 July 2023<br/>
-**Subject**: Reminder of Call for TPAC 2023 Breakout Sessions<br/>
+**Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org
 
 Dear Chairs,
@@ -72,6 +74,39 @@ Dear Chairs,
 TPAC 2023 [1] is only about 6 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please take a moment
 to add yours to the list to generate momentum for the week's agenda.
+We would like to receive all breakout session proposals no later than 
+3 September.
+
+To view proposed sessions:<br/>
+   https://github.com/w3c/tpac2023-breakouts/issues
+
+Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
+   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+
+To propose a session:<br/>
+   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
+
+Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
+
+For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+
+With kind regards,
+Ian Jacobs
+
+[1] https://www.w3.org/2023/09/TPAC/
+
+## Second Reminder of Call for TPAC Breakouts
+**Date**: 28 August 2023<br/>
+**Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
+**To**: chairs@w3.org
+
+Dear Chairs,
+
+TPAC 2023 [1] is just 2 weeks away! If you plan to propose a
+breakout session (for Wednesday, 13 September), please do so before 
+3 September.
+
+@@Possible additions: number of sessions proposed, number of remaining slots.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues

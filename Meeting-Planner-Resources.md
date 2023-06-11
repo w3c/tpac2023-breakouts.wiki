@@ -42,16 +42,16 @@ Once again this year:
 * Breakouts that are public (the "default") will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
 This year we are planning for 8 breakout rooms per time slot, and 7 time slots between 9:30am and 18:30 local time (along with breaks and lunch). For more information about time slots, see:
-   https://tinyurl.com/msj5jt95
+   https://github.com/w3c/tpac2023-breakouts/wiki/Breakout-time-slots
 
 To view proposed sessions:<br/>
-   https://tinyurl.com/yt5kd7dt
+   https://github.com/w3c/tpac2023-breakouts/issues
 
 Before proposing a session, please see good practices for session chairs and how to propose a session (in GitHub):<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>
-   https://tinyurl.com/46668z38
+   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
 Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.
 
@@ -75,13 +75,12 @@ breakout session (for Wednesday, 13 September), please take a moment
 to add yours to the list to generate excitement for the week's agenda.
 
 To view proposed sessions:<br/>
-   https://tinyurl.com/yt5kd7dt
+   https://github.com/w3c/tpac2023-breakouts/issues
 
 Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
-
 To propose a session:<br/>
-   https://tinyurl.com/46668z38
+   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
 Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.
 

@@ -104,7 +104,7 @@ I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see:<br/>
+With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see the TPAC calendar:<br/>
  URL
 
 ## Stable breakout schedule available
@@ -120,7 +120,7 @@ First, thank you for proposing a session at this year's TPAC! I'm pleased to ann
 We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the W3C calendar:<br/>
+Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the TPAC calendar:<br/>
   URL
 
 Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
@@ -132,7 +132,7 @@ To help you prepare for your session, please see our training materials and good
 
 If none of the proposers in your session will be physically present, please let me know to ensure someone local will be available to help with the logistics for the local participants.
 
-If or when you have materials (e.g., slides) that can be linked from your session, please let me know so that I update your session entry accordingly.
+If or when you have materials (e.g., slides) that can be linked from your session, please either add them directly to your GitHub description, or share them via GitHub comments on your session description.
 
 DURING THE MEETING
 

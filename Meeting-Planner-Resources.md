@@ -53,10 +53,9 @@ Before proposing a session, please see good practices for session chairs and how
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.
+Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
 
-If you have any question regarding the broader TPAC event, please write 
-to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
+If you have any question regarding the broader TPAC event, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
 Ian Jacobs
@@ -83,7 +82,7 @@ Before proposing a session, see good practices for session chairs and how to pro
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please contact [ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202022%20Breakout%20sessions&In-Reply-To=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E&References=%3Cefe07648-f11f-b611-f614-41339a15de19%40w3.org%3E) for any question regarding the organization of TPAC breakouts.
+Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
 
 If you have any question regarding the broader TPAC event, please write 
 to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.

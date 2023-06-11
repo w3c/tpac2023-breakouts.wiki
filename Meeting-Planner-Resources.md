@@ -107,6 +107,9 @@ This schedule may still evolve per:<br/>
 With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see the TPAC calendar:<br/>
  URL
 
+With kind regards,
+Ian Jacobs
+
 ## Stable breakout schedule available
 **Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
@@ -143,6 +146,9 @@ I'll follow up with you after TPAC regarding minutes and next steps.
 
 Thanks again for leading a session!
 
+With kind regards,
+Ian Jacobs
+
 ## Post-TPAC thank you and request for minutes 
 **Date**: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
@@ -159,5 +165,9 @@ To that end:
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
 
 Thank you!
+
+With kind regards,
+Ian Jacobs
+
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues

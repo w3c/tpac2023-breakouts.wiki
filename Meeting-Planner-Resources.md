@@ -29,17 +29,17 @@ Dear Chairs,
 
 We look forward to seeing you soon in Seville for TPAC 2023 [1].
 
-Again this year, Wednesday (13 September) will be a type of "unconference" where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
+On Wednesday, 13 September, we will hold our customary "unconference," where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups.
 
-We introduce several new features of the unconference day this year:
+This year we introduce new features of the unconference day:
 
-* The schedule includes both 60-minute and 30-minute sessions.
-* Participants will use GitHub to propose, develop, and update session information. We will automatically  integrate this session information into both the TPAC Web site and TPAC calendar. 
+* Breakout session chairs may choose either 60-minute or 30-minute slots.
+* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and TPAC calendar.
 
 Once again this year:
 
 * All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support.
-* Breakouts that are public (the "default") will be open to anyone to join remotely, free of charge, without a TPAC registration.
+* Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
 This year we are planning for 8 breakout rooms per time slot, and 7 time slots between 9:30am and 18:30 local time (along with breaks and lunch). For more information about time slots, see:
    https://github.com/w3c/tpac2023-breakouts/wiki/Breakout-time-slots
@@ -47,7 +47,7 @@ This year we are planning for 8 breakout rooms per time slot, and 7 time slots b
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-Before proposing a session, please see good practices for session chairs and how to propose a session (in GitHub):<br/>
+Before proposing a session, please see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>

@@ -140,7 +140,7 @@ This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
 With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see the TPAC calendar:<br/>
- URL
+ https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,
 Ian Jacobs
@@ -159,7 +159,7 @@ We've endeavored to accommodate timing requests and to avoid conflicts; for more
   https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
 Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the TPAC calendar:<br/>
-  URL
+  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
 

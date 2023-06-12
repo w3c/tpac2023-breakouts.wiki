@@ -36,7 +36,7 @@ On Wednesday, 13 September, we will hold our customary "unconference," where TPA
 This year we introduce new features of the unconference day:
 
 * Breakout session chairs may choose either 60-minute or 30-minute slots.
-* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and TPAC calendar.
+* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and TPAC calendar [2].
 
 Once again this year:
 
@@ -62,7 +62,8 @@ For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:
 With kind regards,
 Ian Jacobs
 
-[1] https://www.w3.org/2023/09/TPAC/
+[1] https://www.w3.org/2023/09/TPAC/<br/>
+[2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
 **Date**: 28 July 2023<br/>

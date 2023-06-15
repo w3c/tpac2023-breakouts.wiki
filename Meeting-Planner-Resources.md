@@ -36,7 +36,7 @@ On Wednesday, 13 September, we will hold our customary "unconference," where TPA
 This year we introduce new features of the unconference day:
 
 * Breakout session chairs may choose either 60-minute or 30-minute slots.
-* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and TPAC calendar [2].
+* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2023 site and breakout session calendar [2].
 
 Once again this year:
 
@@ -140,7 +140,7 @@ I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see the TPAC calendar:<br/>
+With your W3C account, you can subscribe to sessions of interest in the breakout session calendar. You will receive notifications of any scheduling or room changes. To subscribe, see:<br/>
  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,
@@ -156,13 +156,11 @@ Dear TPAC Breakout Chairs,
 First, thank you for proposing a session at this year's TPAC! I'm pleased to announce a stable schedule for sessions on Wednesday:<br/>
   https://www.w3.org/2023/09/TPAC/breakouts.html
 
-We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
+Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the TPAC calendar:<br/>
+To receive notice of scheduling/room changes, subscribe to the breakout session calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
-
-Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
 
 PREPARATION
 
@@ -192,9 +190,7 @@ Ian Jacobs
 
 Dear TPAC Breakout Chairs,
 
-Thank you for recently running a TPAC breakout session [1]! We would like to make it easy for the
-people who participated in your breakout and the broader W3C community to find out how it went.
-To that end:
+Thank you for recently running a TPAC breakout session [1]! We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
 * Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to me and I will update your session.
 
@@ -204,6 +200,5 @@ Thank you!
 
 With kind regards,
 Ian Jacobs
-
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues

@@ -14,7 +14,7 @@
 |12:45|75|Lunch|
 |14:00|60|**Session 4**|
 |15:00|15|Short break|
-|15:15|30|**Session 5*|
+|15:15|30|**Session 5**|
 |15:45|30|Break|
 |16:15|60|**Session 6**|
 |17:15|15|Short break|

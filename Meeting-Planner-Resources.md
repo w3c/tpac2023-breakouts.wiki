@@ -86,12 +86,12 @@ Before proposing a session, see good practices for session chairs and how to pro
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2023/09/TPAC/
 
@@ -117,12 +117,12 @@ Before proposing a session, see good practices for session chairs and how to pro
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2023/09/TPAC/
 
@@ -143,7 +143,7 @@ With your W3C account, you can subscribe to sessions of interest in the breakout
  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 ## Stable breakout schedule available
 **Date**: 11 September 2023<br/>

@@ -80,11 +80,8 @@ We would like to receive all breakout session proposals no later than
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
-   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
-
-To propose a session:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
+For information about good practices, proposing a session, and more, see:
+   https://github.com/w3c/tpac2023-breakouts/
 
 Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
@@ -111,11 +108,11 @@ breakout session (for Wednesday, 13 September), please do so before
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-Before proposing a session, see good practices for session chairs and how to propose a session:<br/>
-   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+To view proposed sessions:<br/>
+   https://github.com/w3c/tpac2023-breakouts/issues
 
-To propose a session:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
+For information about good practices, proposing a session, and more, see:
+   https://github.com/w3c/tpac2023-breakouts/
 
 Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 

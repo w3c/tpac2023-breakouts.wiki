@@ -20,6 +20,7 @@
 * 11 September
   * Announce [Stable breakout schedule available](#Stable-breakout-schedule-available)
 * 13 September: Breakouts
+  * Set up IRC bots
 * After TPAC:
   * [Post-TPAC thank you and request for minutes](#Post-TPAC-thank-you-and-request-for-minutes)
 

@@ -190,6 +190,8 @@ Thank you for recently running a TPAC breakout session [1]! We would like to mak
 
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
 
+We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC.
+
 Thank you!
 
 With kind regards,

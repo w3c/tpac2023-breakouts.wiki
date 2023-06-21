@@ -43,8 +43,7 @@ Once again this year:
 * All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support.
 * Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
-This year we have space for more than 50 sessions between 9:30am and 18:30 local time (along with breaks and lunch). For more information about time slots, see:<br/>
-   https://github.com/w3c/tpac2023-breakouts/wiki/Breakout-time-slots
+This year we have space for more than 50 sessions between 9:30am and 18:30 local time (along with breaks and lunch). 
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
@@ -55,7 +54,7 @@ Before proposing a session, please see good practices for session chairs and how
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please contact me directly ([ij@w3.org](mailto:ij@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 

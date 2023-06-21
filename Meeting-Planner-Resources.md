@@ -2,7 +2,7 @@
 
 * 14 June: 
   * Registration opens
-* 30 June:
+* 28 June:
   * [Call for TPAC Breakouts](#Call-for-TPAC-Breakouts)
 * 28 July:
   * [Reminder of Call for TPAC Breakouts](#Reminder-of-Call-for-TPAC-Breakouts), with mention of some initial proposals

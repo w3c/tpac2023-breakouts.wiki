@@ -58,12 +58,12 @@ Before proposing a session, please see good practices for session chairs and how
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 [1] https://www.w3.org/2023/09/TPAC/<br/>
 [2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
@@ -87,12 +87,12 @@ To view proposed sessions:<br/>
 For information about good practices, proposing a session, and more, see:
    https://github.com/w3c/tpac2023-breakouts/
 
-Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 [1] https://www.w3.org/2023/09/TPAC/
 
@@ -115,12 +115,12 @@ To view proposed sessions:<br/>
 For information about good practices, proposing a session, and more, see:
    https://github.com/w3c/tpac2023-breakouts/
 
-Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 [1] https://www.w3.org/2023/09/TPAC/
 
@@ -141,7 +141,7 @@ With your W3C account, you can subscribe to sessions of interest in the breakout
  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 ## Stable breakout schedule available
 **Date**: 11 September 2023<br/>
@@ -178,7 +178,7 @@ I'll follow up with you after TPAC regarding minutes and next steps.
 Thanks again for leading a session!
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 ## Post-TPAC thank you and request for minutes 
 **Date**: 20 September 2023<br/>
@@ -198,6 +198,6 @@ We also welcome feedback on your experience organizing and running a breakout se
 Thank you!
 
 With kind regards,
-Ian Jacobs and François Daoust
+Ian and François
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues

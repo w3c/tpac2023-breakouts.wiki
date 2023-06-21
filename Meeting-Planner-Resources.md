@@ -2,6 +2,8 @@
 
 * 14 June: 
   * Registration opens
+* 27 June:
+  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
 * 28 June:
   * [Call for TPAC Breakouts](#Call-for-TPAC-Breakouts)
 * 26 July:

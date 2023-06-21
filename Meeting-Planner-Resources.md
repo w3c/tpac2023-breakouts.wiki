@@ -59,7 +59,7 @@ Please [contact François Daoust and me](mailto:ij@w3.org,fd@w3.org?Subject=Re%3
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2023/09/TPAC/<br/>
 [2] https://www.w3.org/calendar/tpac2023/breakout-sessions/

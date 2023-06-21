@@ -108,9 +108,6 @@ breakout session (for Wednesday, 13 September), please do so before
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-To view proposed sessions:<br/>
-   https://github.com/w3c/tpac2023-breakouts/issues
-
 For information about good practices, proposing a session, and more, see:
    https://github.com/w3c/tpac2023-breakouts/
 

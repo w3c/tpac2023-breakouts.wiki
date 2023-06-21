@@ -23,7 +23,7 @@
 # Email drafts
 
 ## Call for TPAC Breakouts
-**Date**: 30 June 2023<br/>
+**Date**: 28 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
 **To**: chairs@w3.org
 
@@ -65,7 +65,7 @@ Ian Jacobs and François Daoust
 [2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
-**Date**: 28 July 2023<br/>
+**Date**: 26 July 2023<br/>
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org
 
@@ -180,7 +180,7 @@ I'll follow up with you after TPAC regarding minutes and next steps.
 Thanks again for leading a session!
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 ## Post-TPAC thank you and request for minutes 
 **Date**: 20 September 2023<br/>
@@ -198,6 +198,6 @@ Thank you for recently running a TPAC breakout session [1]! We would like to mak
 Thank you!
 
 With kind regards,
-Ian Jacobs
+Ian Jacobs and François Daoust
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues

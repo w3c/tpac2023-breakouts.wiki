@@ -32,7 +32,7 @@
 **To**: chairs@w3.org, w3c-ac-members@w3.org<br/>
 **Cc**: w3t-tpregister@w3.org
 
-Dear Chairs,
+Dear Chairs / Advisory Committee Representative, 
 
 We look forward to seeing you soon in Seville for TPAC 2023 [1].
 
@@ -79,7 +79,7 @@ Ian and François
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org
 
-Dear Chairs,
+Dear Chairs / Advisory Committee Representative, 
 
 TPAC 2023 [1] is only about 6 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please take a moment
@@ -107,7 +107,7 @@ Ian and François
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org
 
-Dear Chairs,
+Dear Chairs / Advisory Committee Representative, 
 
 TPAC 2023 [1] is just 2 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please do so before 

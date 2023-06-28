@@ -29,7 +29,7 @@
 ## Call for TPAC Breakouts
 **Date**: 28 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
-**To**: chairs@w3.org
+**To**: chairs@w3.org, w3c-ac-members@w3.org
 **Cc**: w3t-tpregister@w3.org
 
 Dear Chairs,
@@ -77,7 +77,7 @@ Ian and François
 ## Reminder of Call for TPAC Breakouts
 **Date**: 26 July 2023<br/>
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
-**To**: chairs@w3.org
+**To**: chairs@w3.org, w3c-ac-members@w3.org
 
 Dear Chairs,
 
@@ -105,7 +105,7 @@ Ian and François
 ## Second Reminder of Call for TPAC Breakouts
 **Date**: 28 August 2023<br/>
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
-**To**: chairs@w3.org
+**To**: chairs@w3.org, w3c-ac-members@w3.org
 
 Dear Chairs,
 

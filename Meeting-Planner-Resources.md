@@ -129,37 +129,18 @@ Ian and François
 ## Draft breakout schedule available
 **Date**: 7 September 2023<br/>
 **Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
-**To**: TPAC registrants registered to attend in person
+**To**: Session Chairs
 
-Dear TPAC participants,
+Dear Session Chairs,
 
-I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
+First, thank you for proposing a session at this year's TPAC! We're pleased to announce an initial schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
-
-This schedule may still evolve per:<br/>
- https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
-
-With your W3C account, you can subscribe to sessions of interest in the breakout session calendar. You will receive notifications of any scheduling or room changes. To subscribe, see:<br/>
- https://www.w3.org/calendar/tpac2023/breakout-sessions/
-
-With kind regards,<br/>
-Ian and François
-
-## Stable breakout schedule available
-**Date**: 11 September 2023<br/>
-**Subject**: Getting ready for W3C TPAC breakouts next week<br/>
-**To**: Session chairs
-
-Dear TPAC Breakout Chairs,
-
-First, thank you for proposing a session at this year's TPAC! I'm pleased to announce a stable schedule for sessions on Wednesday:<br/>
-  https://www.w3.org/2023/09/TPAC/breakouts.html
 
 Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-To receive notice of scheduling/room changes, subscribe to the breakout session calendar:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+This schedule may still evolve per:<br/>
+ https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
 PREPARATION
 
@@ -182,6 +163,22 @@ Thanks again for leading a session!
 With kind regards,<br/>
 Ian and François
 
+## Stable breakout schedule available
+**Date**: 11 September 2023<br/>
+**Subject**: Getting ready for W3C TPAC breakouts next week<br/>
+**To**: TPAC registrants
+
+Dear TPAC registrants,
+
+I'm pleased to announce a schedule for Wednesday breakouts:<br/>
+  https://www.w3.org/2023/09/TPAC/breakouts.html
+
+To receive notice of scheduling/room changes, subscribe to the breakout session calendar:<br/>
+  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+
+With kind regards,<br/>
+Ian and François
+
 ## Post-TPAC thank you and request for minutes 
 **Date**: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
@@ -191,7 +188,7 @@ Dear TPAC Breakout Chairs,
 
 Thank you for recently running a TPAC breakout session [1]! We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
-* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to me and I will update your session.
+* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to me and we will update your session.
 
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
 

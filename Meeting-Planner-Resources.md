@@ -24,7 +24,7 @@
 * 20 September:
   * [Post-TPAC thank you and request for minutes](#Post-TPAC-thank-you-and-request-for-minutes)
 
-# Emails
+# Communications
 
 ## Call for TPAC Breakouts
 **Date**: 28 June 2023<br/>

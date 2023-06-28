@@ -59,8 +59,9 @@ Before proposing a session, please see good practices for session chairs and how
 To propose a session:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-We would like to receive all breakout session proposals no later than 3 September. Once we have scheduled sessions,
-they will appear in the TPAC breakout calendar:<br/>
+We would like to receive all breakout session proposals no later than 3 September. 
+
+Once we have scheduled sessions, they will appear in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 

@@ -1,6 +1,7 @@
 # Breakout rooms
 
-* We anticipate 8 rooms per breakout slots
+* We anticipate 8 rooms per breakout slot.
+* Although more rooms are available, based on feedback and experience, there is a preference for no more than 8 sessions in parallel.
 
 # Time slots
 

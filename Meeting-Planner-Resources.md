@@ -145,6 +145,9 @@ Please review that your session is correctly represented and that the proposed t
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
+Session details (including Zoom information) will be available the TPAC breakout calendar:<br/>
+  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+
 PREPARATION
 
 To help you prepare for your session, please see our training materials and good practice documentation:<br/>

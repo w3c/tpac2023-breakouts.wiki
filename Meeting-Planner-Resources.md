@@ -14,7 +14,7 @@
   * Deadline for submitting initial list of proposals.
 * 4 September
   * Assign initial list to a grid and add to calendar.
-  * Determine tracks and label sessions accordingly.
+  * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
 * 7 September:
   * Announce [Draft breakout schedule available](#Draft-breakout-schedule-available)
 * 11 September

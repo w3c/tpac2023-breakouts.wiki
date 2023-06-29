@@ -30,7 +30,7 @@
 **From**: Ian<br/>
 **Date**: 28 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
-**To**: chairs@w3.org
+**To**: chairs@w3.org<br/>
 **Cc**: w3t-tpregister@w3.org
 
 Other copies of this message:

@@ -27,11 +27,11 @@
 # Communications
 
 ## Call for TPAC Breakouts
-**From**: Marcomm Team
+**From**: Marcomm Team<br/>
 **Date**: 28 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org<br/>
-**Cc**: w3t-tpregister@w3.org
+**Cc**: w3t-tpregister@w3.org<br/>
 **Bcc**: Registrants
 
 Dear Chairs / Advisory Committee Representative, 

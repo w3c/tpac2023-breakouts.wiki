@@ -81,7 +81,7 @@ Ian and François
 [2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
-**From**: Ian
+**From**: Ian<br/>
 **Date**: 26 July 2023<br/>
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org
@@ -114,7 +114,7 @@ Ian and François
 [1] https://www.w3.org/2023/09/TPAC/
 
 ## Second Reminder of Call for TPAC Breakouts
-**From**: Ian
+**From**: Ian<br/>
 **Date**: 28 August 2023<br/>
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
 **To**: chairs@w3.org
@@ -190,7 +190,7 @@ With kind regards,<br/>
 Ian and François
 
 ## Stable breakout schedule available
-**From**: Ian
+**From**: Ian<br/>
 **Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
 **To**: Registrants
@@ -207,7 +207,7 @@ With kind regards,<br/>
 Ian and François
 
 ## Post-TPAC thank you and request for minutes 
-**From**: Ian
+**From**: Ian<br/>
 **Date**: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
 **To**: Session chairs

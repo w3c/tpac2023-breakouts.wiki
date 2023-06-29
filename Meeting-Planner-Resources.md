@@ -27,10 +27,12 @@
 # Communications
 
 ## Call for TPAC Breakouts
+**From**: Marcomm Team
 **Date**: 28 June 2023<br/>
 **Subject**: Call for TPAC 2023 Breakout Sessions<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org<br/>
 **Cc**: w3t-tpregister@w3.org
+**Bcc**: Registrants
 
 Dear Chairs / Advisory Committee Representative, 
 
@@ -76,9 +78,11 @@ Ian and François
 [2] https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
+**From**: Marcomm Team
 **Date**: 26 July 2023<br/>
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org
+**Bcc**: Registrants
 
 Dear Chairs / Advisory Committee Representative, 
 
@@ -104,9 +108,11 @@ Ian and François
 [1] https://www.w3.org/2023/09/TPAC/
 
 ## Second Reminder of Call for TPAC Breakouts
+**From**: Marcomm Team
 **Date**: 28 August 2023<br/>
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
 **To**: chairs@w3.org, w3c-ac-members@w3.org
+**Bcc**: Registrants
 
 Dear Chairs / Advisory Committee Representative, 
 
@@ -132,6 +138,7 @@ Ian and François
 [1] https://www.w3.org/2023/09/TPAC/
 
 ## Draft breakout schedule available
+
 **Date**: 7 September 2023<br/>
 **Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
 **To**: Session Chairs
@@ -174,9 +181,10 @@ With kind regards,<br/>
 Ian and François
 
 ## Stable breakout schedule available
+**From**: Marcomm Team
 **Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
-**To**: TPAC registrants
+**To**: Registrants
 
 Dear TPAC registrants,
 
@@ -190,6 +198,7 @@ With kind regards,<br/>
 Ian and François
 
 ## Post-TPAC thank you and request for minutes 
+**From**: Ian
 **Date**: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
 **To**: Session chairs

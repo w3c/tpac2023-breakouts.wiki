@@ -69,7 +69,6 @@ We would like to receive all breakout session proposals no later than 3 Septembe
 Once we have scheduled sessions, they will appear in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
-
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions)>.
@@ -90,7 +89,7 @@ Other copies of this message:
 * Ian will also send to Registrants; include apology for multiple copies.
 * Marcomm will send to w3c-ac-members
 
-Dear Chairs / Advisory Committee Representative, 
+Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
 TPAC 2023 [1] is only about 6 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please take a moment
@@ -100,6 +99,9 @@ We would like to receive all breakout session proposals no later than
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
+
+If there are sessions of particular interest to you, we encourage you to
+express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:
    https://github.com/w3c/tpac2023-breakouts/
@@ -123,7 +125,7 @@ Other copies of this message:
 * Ian will also send to Registrants; include apology for multiple copies.
 * Marcomm will send to w3c-ac-members
 
-Dear Chairs / Advisory Committee Representative, 
+Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
 TPAC 2023 [1] is just 2 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please do so before 
@@ -133,6 +135,9 @@ breakout session (for Wednesday, 13 September), please do so before
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
+
+If there are sessions of particular interest to you, we encourage you to
+express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:
    https://github.com/w3c/tpac2023-breakouts/

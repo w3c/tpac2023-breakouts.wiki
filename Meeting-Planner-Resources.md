@@ -198,7 +198,7 @@ Ian and François
 **From**: Ian<br/>
 **Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
-**To**: Registrants
+**To**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,
 

@@ -85,9 +85,9 @@ Ian and François
 **Subject**: Reminder of Call for TPAC 2023 Breakout Sessions (before 3 September)<br/>
 **To**: chairs@w3.org
 
-Other copies of this message:
-* Ian will also send to Registrants; include apology for multiple copies.
-* Marcomm will send to w3c-ac-members
+> Other copies of this message:
+> * Ian will also send to Registrants; include apology for multiple copies.
+> * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
@@ -121,9 +121,9 @@ Ian and François
 **Subject**: Two Weeks Left to propose a TPAC Breakout Session<br/>
 **To**: chairs@w3.org
 
-Other copies of this message:
-* Ian will also send to Registrants; include apology for multiple copies.
-* Marcomm will send to w3c-ac-members
+> Other copies of this message:
+> * Ian will also send to Registrants; include apology for multiple copies.
+> * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 

@@ -155,7 +155,7 @@ Ian and François
 
 **Date**: 7 September 2023<br/>
 **Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
-**To**: Session Chairs
+**To**: Session Chairs (Expectation is to gather email addresses manually)
 
 Dear Session Chairs,
 

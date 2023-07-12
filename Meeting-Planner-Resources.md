@@ -87,7 +87,7 @@ Ian and François
 **To**: chairs@w3.org
 
 > Other copies of this message:
-> * Ian will also send to Registrants; include apology for multiple copies.
+> * Ian will also send to Registrants in bcc; include apology for multiple copies.
 > * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
@@ -123,7 +123,7 @@ Ian and François
 **To**: chairs@w3.org
 
 > Other copies of this message:
-> * Ian will also send to Registrants; include apology for multiple copies.
+> * Ian will also send to Registrants in bcc; include apology for multiple copies.
 > * Marcomm will send to w3c-ac-members
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
@@ -156,7 +156,7 @@ Ian and François
 
 **Date**: 7 September 2023<br/>
 **Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
-**To**: Session Chairs (Expectation is to gather email addresses manually)
+**Bcc**: Session Chairs (Expectation is to gather email addresses manually)
 
 Dear Session Chairs,
 
@@ -199,7 +199,7 @@ Ian and François
 **From**: Ian<br/>
 **Date**: 11 September 2023<br/>
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
-**To**: Registrants (list available from big meetings info in database)
+**Bcc**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,
 
@@ -216,7 +216,7 @@ Ian and François
 **From**: Ian<br/>
 **Date**: 20 September 2023<br/>
 **Subject**: TPAC breakouts follow-up<br/>
-**To**: Session chairs
+**Bcc**: Session chairs
 
 Dear TPAC Breakout Chairs,
 

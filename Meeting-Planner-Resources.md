@@ -94,9 +94,8 @@ Dear Chairs / Advisory Committee Representative / TPAC Registrants,
 
 TPAC 2023 [1] is only about 6 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please take a moment
-to add yours to the list to generate momentum for the week's agenda.
-We would like to receive all breakout session proposals no later than 
-3 September.
+to do so and generate momentum for the week's agenda. We would like 
+to receive all breakout session proposals no later than 3 September.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues

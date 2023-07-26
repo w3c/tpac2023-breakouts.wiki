@@ -236,3 +236,8 @@ With kind regards,<br/>
 Ian and François
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues
+
+# Track ideas
+
+* Web Components
+* Getting Work Done

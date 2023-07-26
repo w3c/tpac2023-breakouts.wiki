@@ -7,7 +7,7 @@
 * 28 June:
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
 * 26 July:
-  * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-Breakouts)
+  * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
 * 28 August:
   * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts), with mention of some initial proposals
 * 3 September

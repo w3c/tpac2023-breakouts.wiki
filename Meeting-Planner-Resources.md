@@ -23,7 +23,7 @@
 * 13 September: Breakouts
   * Set up IRC bots
 * 20 September:
-  * [Post-TPAC thank you and request for minutes](#Post-TPAC-thank-you-and-request-for-minutes)
+  * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
 # Communications
 

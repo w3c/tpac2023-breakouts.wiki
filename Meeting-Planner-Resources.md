@@ -21,6 +21,7 @@
 * 11 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 13 September: Breakouts
+  * Any last-minute changes (e.g., due to late-breaking proposals from the AB)
   * Set up IRC bots
 * 20 September:
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)

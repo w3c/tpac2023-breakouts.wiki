@@ -104,7 +104,7 @@ To view proposed sessions:<br/>
 If there are sessions of particular interest to you, we encourage you to
 express support through GitHub emojis.
 
-For information about good practices, proposing a session, and more, see:
+For information about good practices, proposing a session, and more, see:<br/>
    https://github.com/w3c/tpac2023-breakouts/
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202023%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.

@@ -5,9 +5,9 @@
 * 27 June:
   * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
 * 28 June:
-  * [Call for TPAC Breakouts](#Call-for-TPAC-Breakouts)
+  * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
 * 26 July:
-  * [Reminder of Call for TPAC Breakouts](#Reminder-of-Call-for-TPAC-Breakouts)
+  * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-Breakouts)
 * 28 August:
   * [Second Reminder of Call for TPAC Breakouts](#Second-Reminder-of-Call-for-TPAC-Breakouts), with mention of some initial proposals
 * 3 September

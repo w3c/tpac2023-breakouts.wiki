@@ -242,3 +242,4 @@ Ian and François
 * Web Components
 * Strategy
 * Developer Experience
+* Ecosystems (financial services, publishing, etc.)

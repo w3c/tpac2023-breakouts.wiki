@@ -9,7 +9,7 @@
 * 26 July:
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-Breakouts)
 * 28 August:
-  * [Second Reminder of Call for TPAC Breakouts](#Second-Reminder-of-Call-for-TPAC-Breakouts), with mention of some initial proposals
+  * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts), with mention of some initial proposals
 * 3 September
   * Deadline for submitting initial list of proposals.
 * 4 September
@@ -17,9 +17,9 @@
   * Assign initial list to a grid and add to calendar.
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
 * 7 September:
-  * Announce [Draft breakout schedule available](#Draft-breakout-schedule-available)
+  * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
 * 11 September
-  * Announce [Stable breakout schedule available](#Stable-breakout-schedule-available)
+  * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 13 September: Breakouts
   * Set up IRC bots
 * 20 September:

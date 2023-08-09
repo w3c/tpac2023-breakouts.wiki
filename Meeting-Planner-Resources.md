@@ -163,7 +163,7 @@ Dear Session Chairs,
 First, thank you for proposing a session at this year's TPAC! We're pleased to announce an initial schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
-Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
+Please review that your session is correctly represented and that the proposed time will work for you. Please also look at the full set of proposed sessions and let us know (by updating your proposal) whether they require additional scheduling considerations. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
 We have proposed a set of "tracks" for related sessions. Please let us know if you have any feedback or suggestions related to tracks and the sessions they include.

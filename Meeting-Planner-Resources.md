@@ -132,7 +132,7 @@ TPAC 2023 [1] is just 2 weeks away! If you plan to propose a
 breakout session (for Wednesday, 13 September), please do so before 
 3 September.
 
-@@Possible additions: number of sessions proposed, number of remaining slots.
+@@Possible additions: number of sessions proposed and number of remaining slots.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues

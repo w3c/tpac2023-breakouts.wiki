@@ -6,8 +6,9 @@
 # Time slots
 
 * The initial schedule below accounts for 48 60-minute sessions and 0 30-minute sessions.
-* If we need to add 8 30-minute sessions, we will shift the schedule 30 minutes earlier, and the 30-minute sessions will be at the end of the day (18:00-18:30).
-* If we need to add 8 60-minute sessions, we will shift the schedule 30 minutes earlier and shorten break and walking times.
+* If we need 56 sessions:
+   * To add 8 30-minute sessions, we will shift the schedule 30 minutes earlier, and the 30-minute sessions will be at the end of the day (18:00-18:30).
+   * To add 8 60-minute sessions, we will shift the schedule 30 minutes earlier and shorten break and walking times.
 
 |Start|Duration|Activity|
 |-----|--------|--------|

@@ -2,11 +2,12 @@
 
 * We anticipate 8 rooms per breakout slot.
 * Although more rooms are available, based on feedback and experience, there is a preference for no more than 8 sessions in parallel.
+
+# Time slots
+
 * The schedule below accounts for 48 60-minute sessions and 0 30-minute sessions.
 * If we need to add 8 30-minute sessions, we will shift the schedule 30 minutes earlier, and the 30-minute sessions will be at the end of the day (18:00-18:30).
 * If we need to add 8 60-minute sessions, we will shift the schedule 30 minutes earlier and shorten break and walking times.
-
-# Time slots
 
 |Start|Duration|Activity|
 |-----|--------|--------|

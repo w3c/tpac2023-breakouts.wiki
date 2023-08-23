@@ -206,7 +206,8 @@ Dear TPAC registrants,
 I'm pleased to announce a schedule for Wednesday breakouts:<br/>
   https://www.w3.org/2023/09/TPAC/breakouts.html
 
-To receive notice of scheduling/room changes, subscribe to the breakout session calendar:<br/>
+Subscribe to the breakout session calendar for each session's room and zoom information. You will
+also receive notice of any scheduling or room changes:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Please review policies and guidance for running and participating in breakout sessions:<br/>

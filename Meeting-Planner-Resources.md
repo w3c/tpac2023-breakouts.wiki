@@ -209,6 +209,12 @@ I'm pleased to announce a schedule for Wednesday breakouts:<br/>
 To receive notice of scheduling/room changes, subscribe to the breakout session calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
+Please review policies and guidance for running and participating in breakout sessions:<br/>
+  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
+
+Please also review this year's health rules for attendees:<br/>
+  https://www.w3.org/2023/09/TPAC/health.html
+
 With kind regards,<br/>
 Ian and François
 

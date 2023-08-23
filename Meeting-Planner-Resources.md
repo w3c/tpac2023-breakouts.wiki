@@ -210,6 +210,11 @@ Subscribe to the breakout session calendar for each session's room and zoom info
 also receive notice of any scheduling or room changes:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
+Please *do not* share zoom links on social media (to avoid unwanted disruptions).
+
+For break and lunch information on Wednesday, see:
+ https://www.w3.org/2023/09/TPAC/schedule.html#wednesday
+
 Please review policies and guidance for running and participating in breakout sessions:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 

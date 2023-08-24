@@ -179,7 +179,10 @@ PREPARATION
 To help you prepare for your session, please see our training materials and good practice documentation:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
-If none of the proposers in your session will be physically present, please let me know to ensure someone local will be available to help with the logistics for the local participants.
+You are welcome to use the TPAC slide template for any presentations:<br/>
+  https://www.w3.org/2023/Talks/TPAC/Templates/
+
+If none of the proposers in your session will be physically present, please let us know to ensure someone local will be available to help with the logistics for the local participants.
 
 If or when you have materials (e.g., slides) that can be linked from your session, please either add them directly to your GitHub description, or share them via GitHub comments on your session description.
 

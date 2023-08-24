@@ -212,7 +212,7 @@ also receive notice of any scheduling or room changes:<br/>
 
 Please *do not* share zoom links on social media (to avoid unwanted disruptions).
 
-For break and lunch information on Wednesday, see:
+The timing of breaks and lunches is slightly different than other days, please see:<br/>
  https://www.w3.org/2023/09/TPAC/schedule.html#wednesday
 
 Please review policies and guidance for running and participating in breakout sessions:<br/>

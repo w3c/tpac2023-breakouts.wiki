@@ -239,7 +239,7 @@ Thank you for recently running a TPAC breakout session [1]! We would like to mak
 
 * Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. 
 
-* Please let us know whether you recorded your session, please be reminded of our recording policy:<br/>
+* Please let us know whether you recorded your session; please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.

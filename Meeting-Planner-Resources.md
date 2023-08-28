@@ -207,7 +207,7 @@ Ian and François
 
 Dear TPAC registrants,
 
-I'm pleased to announce a schedule for Wednesday breakouts:<br/>
+We are pleased to announce a schedule for Wednesday breakouts:<br/>
   https://www.w3.org/2023/09/TPAC/breakouts.html
 
 Subscribe to the breakout session calendar for each session's room and zoom information. You will

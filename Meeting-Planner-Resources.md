@@ -9,7 +9,7 @@
 * 26 July:
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
 * 28 August:
-  * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts), with mention of some initial proposals
+  * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts)
 * 3 September
   * Deadline for submitting initial list of proposals.
 * 4 September

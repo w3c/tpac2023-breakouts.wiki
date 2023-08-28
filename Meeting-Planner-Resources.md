@@ -135,7 +135,7 @@ breakout session (for Wednesday, 13 September), please do so before
 We have already received 46 proposals:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-We are currently planning for a total of 60 sessions, although we can accommodate more. We plan to announce a draft schedule around 7 September.
+We are currently planning for a total of 60 sessions, although we can accommodate more. We plan to announce a draft breakout schedule around 7 September.
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 
@@ -154,7 +154,7 @@ Ian and François
 ## Draft breakout schedule available
 
 **Date**: 7 September 2023<br/>
-**Subject**: Initial schedule for TPAC 2023 breakout sessions<br/>
+**Subject**: Draft schedule for TPAC 2023 breakout sessions<br/>
 **Bcc**: Session Chairs (Expectation is to gather email addresses manually)
 
 Dear Session Chairs,
@@ -202,7 +202,7 @@ Ian and François
 ## Stable breakout schedule available
 **From**: Ian<br/>
 **Date**: 11 September 2023<br/>
-**Subject**: Getting ready for W3C TPAC breakouts next week<br/>
+**Subject**: Stable schedule for TPAC 2023 breakout sessions<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,

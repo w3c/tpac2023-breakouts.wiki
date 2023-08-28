@@ -192,7 +192,7 @@ DURING THE MEETING
 Given the hybrid nature of the event, we strongly encourage you to make use of the IRC channel that is documented in the entry for your session to make sure all participants are aligned within a single system. You're encouraged to use IRC for minutes taking, but if you choose not to, please make sure to share the minutes of your session afterwards. For guidance on scribing, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#training
 
-I'll follow up with you after TPAC regarding minutes and next steps. 
+We plan to follow up with you after TPAC regarding minutes and next steps. 
 
 Thanks again for leading a session!
 

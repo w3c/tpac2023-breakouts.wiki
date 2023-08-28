@@ -135,7 +135,7 @@ breakout session (for Wednesday, 13 September), please do so before
 We have already received 46 proposals:<br/>
    https://github.com/w3c/tpac2023-breakouts/issues
 
-We plan to announce a draft schedule around 7 September.
+We are currently planning for a total of 60 sessions, although we can accommodate more. We plan to announce a draft schedule around 7 September.
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 

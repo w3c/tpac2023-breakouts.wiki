@@ -258,7 +258,9 @@ Ian and François
 
 # Track ideas
 
-* Web Components
-* Strategy
-* Developer Experience
-* Ecosystems (financial services, publishing, etc.)
+* Accessibility: 48, 34, 19, 10
+* Privacy: 46, 35, 25, 4
+* Web Components: 44, 17, 15, 14, 13
+* Getting work done: 45, 43, 9. Also, keep an eye on 29, 26 (and AC meeting inspired sessions to come).
+* Developer Experience: 42, 33, 32
+* Performance: 47, 22, 7, 41. (But these are different areas)

@@ -170,6 +170,8 @@ We have proposed a set of "tracks" for related sessions. Please let us know if y
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
+We plan to announce a stable schedule around 11 September.
+
 Session details (including Zoom information) will be available the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 

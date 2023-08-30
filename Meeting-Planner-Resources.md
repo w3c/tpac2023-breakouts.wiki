@@ -258,9 +258,9 @@ Ian and François
 
 # Track ideas
 
-* Accessibility: 51, 48, 34, 19, 10
-* Privacy: 46, 35, 25, 4
-* Web Components: 44, 17, 15, 14, 13
-* Getting work done: 45, 43, 9. Also, keep an eye on 29, 26 (and AC meeting inspired sessions to come).
-* Developer Experience: 42, 33, 32
-* Performance: 47, 22, 7, 41. (But these are different areas)
+Accessibility: 53, 51, 48, 34, 19, 10 (that's a "full" track already!)
+Privacy: 46, 35, 25, 4
+Web Components: 44, 17, 15, 14, 13
+Getting work done: 57, 45, 43, 9
+Performance: 47, 22, 7, 41
+Developer experience: 42, 33, 32

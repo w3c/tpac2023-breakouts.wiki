@@ -206,10 +206,7 @@ Please *do not* share zoom links on social media (to avoid unwanted disruptions)
 The timing of breaks and lunches is slightly different than other days of TPAC 2023, please see:<br/>
  https://www.w3.org/2023/09/TPAC/schedule.html#wednesday
 
-Please review policies and guidance for running and participating in breakout sessions:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
-
-Please also review this year's health rules for attendees:<br/>
+Please review this year's health rules for attendees:<br/>
   https://www.w3.org/2023/09/TPAC/health.html
 
 With kind regards,<br/>
@@ -230,10 +227,11 @@ If your session description on GitHub indicates that you will use W3C's IRC serv
 During your session tomorrow, please:
 
 * Find scribe(s). 
+* Remind people of policies: code of conduct, antitrust guidance, health policies, recording
 * Be attentive to remote participants.
-* Tell people where the conversation will continue.
+* Before you adjourn, tell people where the conversation will continue.
 
-For more guidance on running your session, see:<br/>
+For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 
 Session details (including Zoom information) are available in the TPAC breakout calendar:<br/>

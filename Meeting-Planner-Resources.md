@@ -258,6 +258,8 @@ Ian and François
 
 # Track ideas
 
+These were derived based on proposed session topics. 
+
 * Accessibility
 * Privacy
 * Web Components

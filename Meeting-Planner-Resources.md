@@ -228,7 +228,7 @@ Before your breakout session tomorrow:
 During your session, please:
 
 * Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, health policies, recording
+* Remind people of policies: code of conduct, antitrust guidance, health policies, recording (if applicable).
 * Be attentive to remote participants.
 * Before you adjourn, tell people where the conversation will continue.
 

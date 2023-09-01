@@ -166,7 +166,7 @@ Action for you ASAP (and no later than 10 September):
  * Check that the slot(s) assigned for your session work. If not, please let us know.
 
 Other actions before 13 September:
- * Prepare for your session.<br/>
+ * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
  * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2023/Talks/TPAC/Templates/

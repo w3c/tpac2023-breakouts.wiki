@@ -220,11 +220,12 @@ Ian and François
 
 Dear Session Chairs,
 
-Before your session tomorrow, please add to your GitHub session description any links you have to an agenda and/or slides.
+Before your breakout session tomorrow:
 
-If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
+* Please add to your GitHub session description any links you have to an agenda and/or slides.
+* If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
 
-During your session tomorrow, please:
+During your session, please:
 
 * Find scribe(s). 
 * Remind people of policies: code of conduct, antitrust guidance, health policies, recording

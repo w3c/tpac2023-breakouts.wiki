@@ -169,7 +169,7 @@ Action for you ASAP (and no later than 10 September):
 
 Other actions before 13 September:
  * Prepare for your session:<br/>
-   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2023/Talks/TPAC/Templates/
 

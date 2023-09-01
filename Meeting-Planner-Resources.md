@@ -175,7 +175,7 @@ Action by 13 September:
 
 Upcoming schedule:
 * 11 September: Announcement of stable breakout calendar
-* 12 September: Announcement to remind you of key actions during your session
+* 12 September: Announcement with reminder of key actions during your session
 * 13 September: Day of your session
 
 Session details (including Zoom information) will be available in the TPAC breakout calendar:<br/>

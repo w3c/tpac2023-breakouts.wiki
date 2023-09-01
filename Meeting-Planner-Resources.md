@@ -231,6 +231,8 @@ During your session tomorrow, please:
 * Be attentive to remote participants.
 * Before you adjourn, tell people where the conversation will continue.
 
+If you need help, you'll find us on #tpac-breakout-help.
+
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 

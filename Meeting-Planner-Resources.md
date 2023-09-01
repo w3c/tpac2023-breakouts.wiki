@@ -161,7 +161,7 @@ Ian and François
 
 Dear Session Chairs,
 
-Thank you for proposing a session at this year's TPAC! We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
+We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
 Action for you ASAP (and no later than 10 September):

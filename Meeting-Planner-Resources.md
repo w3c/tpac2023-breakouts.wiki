@@ -20,6 +20,8 @@
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
 * 11 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
+* 12 September
+  * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
 * 13 September: Breakouts
   * Any last-minute changes (e.g., due to late-breaking proposals from the AB)
   * Set up IRC bots
@@ -155,11 +157,11 @@ Ian and François
 
 **Date**: 7 September 2023<br/>
 **Subject**: Draft schedule for TPAC 2023 breakout sessions<br/>
-**Bcc**: Session Chairs (Expectation is to gather email addresses manually)
+**Bcc**: Session Chairs (Emails available via breakout repo tool)
 
 Dear Session Chairs,
 
-First, thank you for proposing a session at this year's TPAC! We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
+Thank you for proposing a session at this year's TPAC! We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
 Action for you ASAP (and no later than 10 September):
@@ -209,6 +211,33 @@ Please review policies and guidance for running and participating in breakout se
 
 Please also review this year's health rules for attendees:<br/>
   https://www.w3.org/2023/09/TPAC/health.html
+
+With kind regards,<br/>
+Ian and François
+
+## Reminder about Key Breakout Session Actions
+**From**: Ian<br/>
+**Date**: 12 September 2023<br/>
+**Subject**: Reminder about Key Breakout Session Actions<br/>
+**Bcc**: Session Chairs (Emails available via breakout repo tool)
+
+Dear Session Chairs,
+
+Before your session tomorrow, please add to your GitHub session description any links you have to an agenda and/or slides.
+
+If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
+
+During your session tomorrow, please:
+
+* Find scribe(s). 
+* Be attentive to remote participants.
+* Tell people where the conversation will continue.
+
+For more guidance on running your session, see:<br/>
+https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
+
+Session details (including Zoom information) are available in the TPAC breakout calendar:<br/>
+  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,<br/>
 Ian and François

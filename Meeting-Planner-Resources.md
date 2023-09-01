@@ -165,7 +165,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
 Action by 10 September (and as soon as you can):
- * Check that the slot(s) assigned for your session work. If not, please let us know.
+ * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.
 
 Action by 13 September:
  * Prepare for your session:<br/>

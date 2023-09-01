@@ -159,40 +159,25 @@ Ian and François
 
 Dear Session Chairs,
 
-First, thank you for proposing a session at this year's TPAC! We're pleased to announce an initial schedule for TPAC breakout sessions:<br/>
+First, thank you for proposing a session at this year's TPAC! We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
-Please review that your session is correctly represented and that the proposed time will work for you. Please also look at the full set of proposed sessions and bring to our attention (by updating your proposal) any additional scheduling considerations. If not, please let us know. Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
+Action for you ASAP (and no later than 10 September):
+ * Check that the slot(s) assigned for your session work. If not, please let us know.
 
-We have proposed a set of "tracks" for related sessions. Please let us know if you have any feedback or suggestions related to tracks and the sessions they include.
+Other actions before 13 September:
+ * Prepare for your session.<br/>
+   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+ * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
+   https://www.w3.org/2023/Talks/TPAC/Templates/
 
-This schedule may still evolve per:<br/>
- https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
-
-We plan to announce a stable schedule around 11 September.
+Upcoming calendar:
+* 11 September: Stable schedule announced
+* 12 September: Reminder of key actions during your session
+* 13 September: Your session
 
 Session details (including Zoom information) will be available the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
-
-PREPARATION
-
-To help you prepare for your session, please see our training materials and good practice documentation:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
-
-You are welcome to use the TPAC slide template for any presentations:<br/>
-  https://www.w3.org/2023/Talks/TPAC/Templates/
-
-If none of the proposers in your session will be physically present, please let us know to ensure someone local will be available to help with the logistics for the local participants.
-
-If or when you have materials (e.g., slides) that can be linked from your session, please either add them directly to your GitHub description, or share them via GitHub comments on your session description.
-
-DURING THE MEETING
-
-Given the hybrid nature of the event, we strongly encourage you to make use of the IRC channel that is documented in the entry for your session to make sure all participants are aligned within a single system. You're encouraged to use IRC for minutes taking, but if you choose not to, please make sure to share the minutes of your session afterwards. For guidance on scribing, see:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#training
-
-We plan to follow up with you after TPAC regarding minutes and next steps. 
 
 Thanks again for leading a session!
 

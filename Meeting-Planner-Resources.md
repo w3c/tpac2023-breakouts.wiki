@@ -171,12 +171,12 @@ Other actions before 13 September:
  * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2023/Talks/TPAC/Templates/
 
-Upcoming calendar:
-* 11 September: Stable schedule announced
-* 12 September: Reminder of key actions during your session
-* 13 September: Your session
+Upcoming schedule:
+* 11 September: Announcement of stable breakout calendar
+* 12 September: Announcement to remind you of key actions during your session
+* 13 September: Day of your session
 
-Session details (including Zoom information) will be available the TPAC breakout calendar:<br/>
+Session details (including Zoom information) will be available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Thanks again for leading a session!

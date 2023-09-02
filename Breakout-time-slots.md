@@ -1,6 +1,6 @@
 # Breakout rooms
 
-* We received more than 60 proposals, so we will aim for 11 rooms.
+* Due to the number of proposals received (over 60) we have increased the number of rooms for breakouts to 11.
 
 # Time slots
 

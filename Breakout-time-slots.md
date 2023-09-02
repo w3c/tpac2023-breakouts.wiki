@@ -21,9 +21,5 @@
 
 ## Notes on slots
 
-* The initial schedule accounts for 60 60-minute sessions and 0 30-minute sessions.
-   * It is preferable to start at 9:30 due to typical evening meal schedules. It is possible to start 30 minutes earlier if needed to accommodate more sessions.
-   * The day should end no later than 18:30 because there is a 19:00 reception. 
-* If we need 70 sessions:
-   * To add 10 30-minute sessions, we will shift the schedule 30 minutes earlier, and the 30-minute sessions will be at the end of the day (18:00-18:30).
-   * To add 10 60-minute sessions, we will shift the schedule 30 minutes earlier and shorten break and walking times.
+* The day should end no later than 18:30 because there is a 19:00 reception.
+* We originally included explicit 30-minute sessions, but we received only a very small number of requests for 30-minute sessions. So we removed 30-minute sessions. People can end sessions early, of course.

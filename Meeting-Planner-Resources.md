@@ -201,7 +201,7 @@ For session details (including zoom information), please subscribe to the breako
 which we will keep up-to-date in case of any changes:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
-Please *do not* share zoom links on social media (to avoid unwanted disruptions).
+Please do not share zoom links on social media (to avoid unwanted disruptions).
 
 The timing of breaks and lunches is slightly different than other days of TPAC 2023, please see:<br/>
  https://www.w3.org/2023/09/TPAC/schedule.html#wednesday

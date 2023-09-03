@@ -167,7 +167,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
 We recommend the following actions:
 
 -By 10 September (and as soon as you can):
- * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.</br>
+ * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
 -By 13 September:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session

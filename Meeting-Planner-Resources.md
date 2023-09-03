@@ -220,7 +220,10 @@ Ian and François
 
 Dear Session Chairs,
 
-Before your breakout session tomorrow:
+Room, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
+  https://www.w3.org/calendar/tpac2023/breakout-sessions/
+
+Before your session:
 
 * Please add to your GitHub session description any links you have to an agenda and/or slides.
 * If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
@@ -237,9 +240,6 @@ https://irc.w3.org/?channels=tpac-help
 
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
-
-Session details (including Zoom information) are available in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 With kind regards,<br/>
 Ian and François

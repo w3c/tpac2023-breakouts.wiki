@@ -282,3 +282,8 @@ These were derived based on proposed session topics.
 * Getting work done
 * Performance
 * Developer experience
+
+# Day of the Breakouts
+
+* Join and watch #tpac-help
+* Set up IRC bots in each session channel just before start of session

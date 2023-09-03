@@ -164,10 +164,11 @@ Dear Session Chairs,
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
  https://www.w3.org/2023/09/TPAC/breakouts.html
 
-Action by 10 September (and as soon as you can):
- * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.
+We recommend the following actions:
 
-Action by 13 September:
+-By 10 September (and as soon as you can):
+ * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.
+-By 13 September:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>

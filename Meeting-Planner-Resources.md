@@ -221,7 +221,7 @@ Ian and François
 
 Dear Session Chairs,
 
-Room, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
+Room name, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Before your session:

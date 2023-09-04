@@ -178,7 +178,7 @@ Upcoming schedule:
 * 12 September: Announcement with reminder of key actions during your session
 * 13 September: Day of your session
 
-Session details (including Zoom information) will be available in the TPAC breakout calendar:<br/>
+Session details (including room name and Zoom information) will be available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Thanks again for leading a session!

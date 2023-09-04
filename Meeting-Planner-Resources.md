@@ -166,7 +166,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
 
 By 10 September (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
- * If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
+ * If no session Chair will be in-person at TPAC, let us know by responding privately to this message.
 
 By 13 September, please:
  * Prepare for your session:<br/>

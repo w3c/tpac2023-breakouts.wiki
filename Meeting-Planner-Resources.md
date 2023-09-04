@@ -228,7 +228,8 @@ Before your session:
 
 * Please add to your GitHub session description any links you have to an agenda and/or slides.
 * If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
-* If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
+* The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. By default, you will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
+https://www.w3.org/2001/12/zakim-irc-bot.html
 
 During your session, please:
 

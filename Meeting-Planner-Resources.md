@@ -279,4 +279,4 @@ Ian and François
 # Day of the Breakouts
 
 * Join and watch #tpac-help
-* Set up IRC bots in each session channel just before start of session
+* Set up IRC bots before the day starts. (This relies on us properly configuring the bots to stay in the channel instead of leaving due to inactivity.)

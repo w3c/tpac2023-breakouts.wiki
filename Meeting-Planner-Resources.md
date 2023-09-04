@@ -233,6 +233,7 @@ https://www.w3.org/2001/12/zakim-irc-bot.html
 
 During your session, please:
 
+* Start your Zoom session by pushing the "Breakout" entry on the zoom device in your room.
 * Find scribe(s). 
 * Remind people of policies: code of conduct, antitrust guidance, health policies, recording (if applicable).
 * Be attentive to remote participants.

@@ -174,7 +174,7 @@ By 13 September, please:
  * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2023/Talks/TPAC/Templates/
 
-We have created several "tracks" for thematically related sessions. For a given track, we do not schedule sessions during the same time slot, except when the track has more sessions than available slots (e.g., Accessibility).
+Note: We have created several "tracks" for thematically related sessions. For a given track, we do not schedule sessions during the same time slot, except when the track has more sessions than available slots (e.g., Accessibility).
 
 Upcoming schedule:
 * 11 September: Announcement of stable breakout calendar

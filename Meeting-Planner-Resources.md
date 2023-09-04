@@ -24,6 +24,7 @@
   * Announce [Reminder about key breakout session actions](#reminder-about-key-breakout-session-actions)
 * 13 September: Breakouts
   * Any last-minute changes (e.g., due to late-breaking proposals from the AB)
+  * Join and watch #tpac-help
   * Set up IRC bots
 * 20 September:
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
@@ -280,8 +281,3 @@ With kind regards,<br/>
 Ian and François
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues
-
-# Day of the Breakouts
-
-* Join and watch #tpac-help
-* Set up IRC bots before the day starts. (This relies on us properly configuring the bots to stay in the channel instead of leaving due to inactivity.)

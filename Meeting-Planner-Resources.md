@@ -274,17 +274,6 @@ Ian and François
 
 [1] https://github.com/w3c/tpac2023-breakouts/issues
 
-# Track ideas
-
-These were derived based on proposed session topics. 
-
-* Accessibility
-* Privacy
-* Web Components
-* Getting work done
-* Performance
-* Developer experience
-
 # Day of the Breakouts
 
 * Join and watch #tpac-help

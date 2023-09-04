@@ -206,6 +206,8 @@ which we will keep up-to-date in case of any changes:<br/>
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
+We have created several "tracks" for thematically related sessions. For a given track, we do not schedule sessions during the same time slot, except when the track has more sessions than available slots (e.g., Accessibility).
+
 The timing of breaks and lunches is slightly different than other days of TPAC 2023, please see:<br/>
  https://www.w3.org/2023/09/TPAC/schedule.html#wednesday
 

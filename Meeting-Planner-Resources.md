@@ -166,6 +166,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
 
 By 10 September (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
+ * If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
 
 By 13 September, please:
  * Prepare for your session:<br/>
@@ -226,6 +227,7 @@ Room, zoom, and other information about your breakout session tomorrow is availa
 Before your session:
 
 * Please add to your GitHub session description any links you have to an agenda and/or slides.
+* If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
 * If your session description on GitHub indicates that you will use W3C's IRC server, the meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running before your session starts.
 
 During your session, please:

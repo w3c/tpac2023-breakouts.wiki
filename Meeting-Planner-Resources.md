@@ -16,7 +16,7 @@
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
-* 7 September:
+* 7 September (but done 6 Sep in practice):
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
 * 11 September
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)

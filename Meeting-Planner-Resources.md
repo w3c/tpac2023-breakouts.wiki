@@ -165,7 +165,7 @@ Dear Session Chairs,
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions in multiple formats:
 
 * Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid
-* Detailed list: https://www.w3.org/2023/09/TPAC/breakouts.html
+* Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html
 
 By 10 September (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
@@ -199,8 +199,10 @@ Ian and François
 
 Dear TPAC registrants,
 
-We are pleased to announce a schedule for Wednesday breakouts:<br/>
-  https://www.w3.org/2023/09/TPAC/breakouts.html
+We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions in multiple formats:
+
+* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid
+* Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html
 
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,
 which we will keep up-to-date in case of any changes:<br/>

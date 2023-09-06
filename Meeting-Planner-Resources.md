@@ -162,8 +162,10 @@ Ian and François
 
 Dear Session Chairs,
 
-We're pleased to announce a DRAFT schedule for TPAC breakout sessions:<br/>
- https://www.w3.org/2023/09/TPAC/breakouts.html
+We're pleased to announce a DRAFT schedule for TPAC breakout sessions in multiple formats:
+
+* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid
+* Detailed list: https://www.w3.org/2023/09/TPAC/breakouts.html
 
 By 10 September (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
@@ -172,18 +174,17 @@ By 10 September (and as soon as you can), please:
 By 13 September, please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
- * Add to your GitHub session description any links to the agenda and/or slides. A slide template is available if you wish to use it:<br/>
-   https://www.w3.org/2023/Talks/TPAC/Templates/
+ * Add to your GitHub session description any links to the agenda and/or slides. Please only add links to your session description. You can use issue comments for agenda details (and link to it from the session description).
+
+A slide template is available if you wish to use it:<br/>    
+https://www.w3.org/2023/Talks/TPAC/Templates/
 
 Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
 
 Upcoming schedule:
-* 11 September: Announcement of stable breakout calendar
+* 11 September: Announcement of stable breakout calendar. Session details (including room name and Zoom information) will be available in the TPAC breakout calendar.
 * 12 September: Announcement with reminder of key actions during your session
 * 13 September: Day of your session
-
-Session details (including room name and Zoom information) will be available in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Thanks again for leading a session!
 

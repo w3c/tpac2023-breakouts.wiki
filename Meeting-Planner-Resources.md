@@ -162,7 +162,7 @@ Ian and François
 
 Dear TPAC Breakout Session Chairs,
 
-We're pleased to announce a DRAFT schedule for TPAC breakout sessions in multiple formats:
+We're pleased to announce a DRAFT schedule for TPAC breakout sessions, available in multiple formats:
 
 * Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html
@@ -199,7 +199,7 @@ Ian and François
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions in multiple formats:
+We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions, available in multiple formats:
 
 * Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html

@@ -164,7 +164,7 @@ Dear Session Chairs,
 
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions in multiple formats:
 
-* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid
+* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html
 
 By 10 September (and as soon as you can), please:
@@ -201,7 +201,7 @@ Dear TPAC registrants,
 
 We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions in multiple formats:
 
-* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid
+* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html
 
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,

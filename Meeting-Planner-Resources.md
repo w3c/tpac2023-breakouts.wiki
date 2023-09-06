@@ -158,9 +158,9 @@ Ian and François
 
 **Date**: 7 September 2023<br/>
 **Subject**: Draft schedule for TPAC 2023 breakout sessions<br/>
-**Bcc**: Session Chairs (Emails available via breakout repo tool)
+**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
-Dear Session Chairs,
+Dear TPAC Breakout Session Chairs,
 
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions in multiple formats:
 
@@ -225,9 +225,9 @@ Ian and François
 **From**: Ian<br/>
 **Date**: 12 September 2023<br/>
 **Subject**: Reminder about Key Breakout Session Actions<br/>
-**Bcc**: Session Chairs (Emails available via breakout repo tool)
+**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
-Dear Session Chairs,
+Dear TPAC Breakout Session Chairs,
 
 Room name, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/

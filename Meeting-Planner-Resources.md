@@ -176,7 +176,7 @@ By 13 September, please:
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your GitHub session description any links to the agenda and/or slides. Please only add links to your session description. You can use an issue comment for agenda details (and link to it from the session description).
 
-A slide template is available if you wish to use it:
+A slide template is available if you wish to use it:<br/>
 https://www.w3.org/2023/Talks/TPAC/Templates/
 
 Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.

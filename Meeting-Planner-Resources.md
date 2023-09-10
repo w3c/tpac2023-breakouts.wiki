@@ -201,11 +201,11 @@ Dear TPAC registrants,
 
 We're pleased to announce a stable schedule for Wednesday TPAC breakout sessions, available in multiple formats:
 
-* Summary (as a grid in wide screens): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
+* Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2023/09/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2023/09/TPAC/breakouts.html#intro
 
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,
-which we will keep up-to-date in case of any changes:<br/>
+which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/tpac2023/breakout-sessions/
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).

@@ -265,11 +265,11 @@ Ian and François
 
 Dear TPAC Breakout Chairs,
 
-Thank you for recently running a TPAC breakout session [1]! We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
 * Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. 
 
-* Please make sure your agenda and meeting materials are publicly readable.
+* Please make sure your agenda and meeting materials are publicly available.
 
 * Please let us know whether you recorded your session; please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions

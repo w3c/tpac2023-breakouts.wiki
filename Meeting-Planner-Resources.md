@@ -267,14 +267,16 @@ Dear TPAC Breakout Chairs,
 
 Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
-* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. 
+* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session.
 
-* Please make sure your agenda and meeting materials are publicly available.
+* Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
 
-* Please let us know whether you recorded your session; please be reminded of our recording policy:<br/>
+* If you recorded your session with your own means, please let us know; please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
-* To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the Github issue where you described your session.
+* If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript.
+
+* To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
 
 * Please **do not close** the issue associated with your session!
 

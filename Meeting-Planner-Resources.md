@@ -271,10 +271,8 @@ Thank you for running a TPAC breakout session [1]. We would like to make it easy
 
 * Please make sure your meeting materials are publicly available and can be easily archived. Where possible, we will copy meeting materials to w3.org for posterity.
 
-* If you recorded your session with your own means, please let us know; please be reminded of our recording policy:<br/>
+* If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript. Please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
-
-* If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript.
 
 * To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
 

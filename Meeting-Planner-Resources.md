@@ -274,7 +274,7 @@ Thank you for running a TPAC breakout session [1]. We would like to make it easy
 * If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript. Please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
-* To let people know where the discussion will continue (e.g, in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
+* To let people know where the discussion will continue (e.g., in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
 
 * Please **do not close** the issue associated with your session!
 

@@ -6,6 +6,7 @@
   * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
 * 28 June:
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
+  * FOR 2024: Seek volunteers to be buddies for first-time session chairs.
 * 26 July:
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
 * 28 August:
@@ -41,6 +42,8 @@
 > Other copies of this message:
 > * Ian will also send to Registrants; include apology for multiple copies.
 > * Marcomm will send to w3c-ac-members
+
+**FOR 2024**: Include call for volunteers to be session buddies for first-time chairs.
 
 Dear Chairs / Advisory Committee Representative, 
 
